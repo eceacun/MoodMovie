@@ -1,10 +1,8 @@
-# MoodMovie
-
 # 🎬 MoodMovie — Ruh Haline Göre Film Öneri Platformu (UI/UX Tasarımı)
 
 **MoodMovie**, kullanıcıların o anki ruh hallerine (mutlu, hüzünlü, gergin, nostaljik vb.) ve izleme tercihlerine göre en uygun filmleri kolayca keşfetmelerini sağlayan modern ve kullanıcı odaklı bir web platformu arayüz prototipidir.
 
-🔗 **Canlı Figma Prototipi:** [MoodMovie Tasarımını Figma'da Görüntüle]((https://www.figma.com/design/UjuDtx8V9XrGkUuI67Tubh/MoodMovie?node-id=0-1&t=rSQLHikrFP616oTG-1))
+🔗 **Canlı Figma Prototipi:** [MoodMovie Tasarımını Figma'da Görüntüle](https://www.figma.com/design/UjuDtx8V9XrGkUuI67Tubh/MoodMovie?node-id=0-1&t=rSQLHikrFP616oTG-1)
 
 ---
 
@@ -24,10 +22,8 @@
 | :---: | :---: |
 | ![Ana Sayfa](images/AnaSayfa.png) | ![Film Detay](images/KartDetay.png) |
 
-| Hakkımızda & İletişim |
-| :---: | :---: |
-| ![İletişim](images/İletişim.png) |
-
+### Hakkımızda & İletişim Ekranı
+![İletişim](images/İletişim.png)
 
 ---
 

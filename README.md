@@ -22,6 +22,9 @@
 | :---: | :---: |
 | ![Ana Sayfa](images/AnaSayfa.png) | ![Film Detay](images/KartDetay.png) |
 
+### Kategoriler 
+![Kategoriler](images/Kategoriler.png)
+
 ### Hakkımızda & İletişim Ekranı
 ![İletişim](images/İletişim.png)
 
